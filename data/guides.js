@@ -218,7 +218,7 @@ export const guides = [
       "How to set realistic expectations for a short-term rental investment: ramp-up periods, seasonality, expenses, variability, and how to read results claims.",
     excerpt:
       "Short-term rental results vary by market, property, season, and operations. Here is how to think about ramp-up, expenses, and variability before you invest.",
-    updated: "2026-09-24",
+    updated: "2026-11-28",
     readTime: "10 min read",
     content: `
 <p>Short-term rental marketing often leads with the best outcomes. That is understandable, but it can leave new investors with expectations that do not match how rental properties actually behave. This guide explains the factors that shape results, why outcomes vary so widely between properties, and how to read any results claim, including claims made by programs like BNB Accelerator, with a critical eye.</p>
@@ -252,6 +252,11 @@ export const guides = [
 <li>HOA dues, if applicable</li>
 </ul>
 <p>When someone shares a revenue figure, ask whether it is gross or net, and net of which expenses. A property with impressive gross revenue can still produce thin or negative cash flow if expenses or financing costs are high. For a primer on return metrics, see our post on <a href="/blog/str-cash-on-cash-return-explained">cash-on-cash return</a>.</p>
+
+<h2 id="compare-results-samples">Check which properties a program review includes</h2>
+<p>Ask for the number of properties in the reporting group, how many had results for the full period, and why any were left out. Separate properties that were operating for the full period from listings that opened later or stopped taking bookings.</p>
+<p>In a fictional review of eight purchases, four properties have a full year of reporting, two opened halfway through the period, and two had yet to launch. An average calculated from the four full-year properties describes those four. Ask for the dates and reporting status of the other purchases before treating that average as evidence about all eight.</p>
+<p>Use the <a href="/guides/how-to-evaluate-str-accelerator-program#compare-proposals">worked accelerator proposal comparison</a> to record how each program defines its reporting group and what evidence remains open.</p>
 
 <h2>Upfront Capital Matters as Much as Monthly Results</h2>
 <p>Return on investment depends on how much capital you put in, not only on what the property earns. Two properties with similar monthly cash flow can have very different returns if one required a much larger down payment, renovation, or furnishing budget. Always ask for the total capital deployed, including down payment, closing costs, furnishing, renovation, and startup reserves, when you evaluate a result. Our <a href="/blog/how-much-money-to-start-airbnb-business">guide to startup capital</a> walks through the categories.</p>
