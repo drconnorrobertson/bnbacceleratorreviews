@@ -44,6 +44,13 @@ export default function GuidesIndexPage() {
             done-for-you service, including ours. This site is owned by BNB Accelerator, and we
             encourage you to apply these standards to every program you consider.
           </p>
+          <nav aria-label="Choose a guide for your review" className="mt-6">
+            <ul className="space-y-2 text-gray-700">
+              <li>Comparing written offers? <Link className="underline" href="/guides/how-to-evaluate-str-accelerator-program#compare-proposals">Work through two accelerator proposals.</Link></li>
+              <li>Reviewing a payout screenshot? <Link className="underline" href="/guides/str-program-red-flags#verify-a-results-screenshot">Check what the reported number includes.</Link></li>
+              <li>Comparing reported outcomes? <Link className="underline" href="/guides/realistic-str-investing-results#compare-results-samples">See how the reporting sample changes the comparison.</Link></li>
+            </ul>
+          </nav>
         </div>
       </section>
       <section className="py-12">
