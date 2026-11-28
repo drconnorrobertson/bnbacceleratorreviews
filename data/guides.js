@@ -285,7 +285,7 @@ export const guides = [
 <p>Also consider your time horizon. Real estate returns often come from a combination of cash flow, loan paydown, potential appreciation, and tax treatment, which play out over years rather than months. Consult a qualified tax professional about your specific situation before relying on any tax benefit.</p>
 
 <h2>How This Applies to Any Program</h2>
-<p>Whether you work with a coach, a done-with-you team, or a done-for-you service like BNB Accelerator, no provider controls the market. What a good provider can do is make informed decisions, execute well, and be transparent about assumptions. Ask every program you evaluate to walk you through its assumptions, and compare them using our <a href="/guides/how-to-evaluate-str-accelerator-program">evaluation framework</a> and our list of <a href="/guides/str-program-red-flags">red flags</a>.</p>
+<p>Whether you work with a coach, a done-with-you team, or a done-for-you service like BNB Accelerator, no provider controls the market. What a good provider can do is make informed decisions, execute well, and be transparent about assumptions. Ask every program you evaluate to walk you through its assumptions, and compare them using our <a href="/guides/how-to-evaluate-str-accelerator-program#compare-proposals">evaluation framework</a> and our list of <a href="/guides/str-program-red-flags">red flags</a>.</p>
 `,
     faqs: [
       {
