@@ -258,6 +258,9 @@ export const guides = [
 <p>In a fictional review of eight purchases, four properties have a full year of reporting, two opened halfway through the period, and two had yet to launch. An average calculated from the four full-year properties describes those four. Ask for the dates and reporting status of the other purchases before treating that average as evidence about all eight.</p>
 <p>Use the <a href="/guides/how-to-evaluate-str-accelerator-program#compare-proposals">worked accelerator proposal comparison</a> to record how each program defines its reporting group and what evidence remains open.</p>
 
+<h3 id="compare-the-same-reporting-period">Compare the same period and measure</h3>
+<p>Suppose one fictional report shows $30,000 in gross booking revenue over six months and another shows $24,000 in net operating income over twelve months. The figures describe different measures and periods. Ask each provider for a month-by-month breakdown of gross revenue and operating costs for the same set of months. If the reports cannot be aligned, leave that comparison open and record what is missing. The <a href="/guides/str-program-red-flags#verify-a-results-screenshot">payout screenshot checklist</a> gives you questions to use when a provider shares only one month.</p>
+
 <h2>Upfront Capital Matters as Much as Monthly Results</h2>
 <p>Return on investment depends on how much capital you put in, not only on what the property earns. Two properties with similar monthly cash flow can have very different returns if one required a much larger down payment, renovation, or furnishing budget. Always ask for the total capital deployed, including down payment, closing costs, furnishing, renovation, and startup reserves, when you evaluate a result. Our <a href="/blog/how-much-money-to-start-airbnb-business">guide to startup capital</a> walks through the categories.</p>
 
