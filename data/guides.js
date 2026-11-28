@@ -74,7 +74,7 @@ export const guides = [
 <p>If you have limited time and want a hands-off investment, a coaching program may leave you with more work than you expected. If you enjoy the process and want to build skills, a done-for-you service may feel like you are paying for work you would rather do yourself.</p>
 
 <h2>Step 7: Compare Programs on the Same Scorecard</h2>
-<h3>A worked review of two accelerator proposals</h3><p>Suppose one program quotes a lower fee and offers group calls, while a second includes individual property reviews. Ask each provider to show where the written scope identifies who reviews your deal, how many reviews are included, and what happens if you walk away from the property. Record unanswered questions as pending, then compare the cost of getting the same support through each option.</p>
+<h3 id="compare-proposals">A worked review of two accelerator proposals</h3><p>Suppose one program quotes a lower fee and offers group calls, while a second includes individual property reviews. Ask each provider to show where the written scope identifies who reviews your deal, how many reviews are included, and what happens if you walk away from the property. Record unanswered questions as pending, then compare the cost of getting the same support through each option.</p>
 <p>Finally, put each program you are considering on a single scorecard. Rate each one on scope clarity, quality of evidence, incentive transparency, contract fairness, total cost including extras, and personal fit. Weight the categories based on what matters most to you. This keeps you from being swayed by whichever sales call happened most recently.</p>
 <p>If you want a companion checklist for your calls, see our list of <a href="/guides/questions-to-ask-before-joining-str-program">questions to ask before joining an STR program</a>, and review our <a href="/guides/str-program-red-flags">STR program red flags</a> guide before you sign anything.</p>
 
@@ -333,7 +333,7 @@ export const guides = [
 
 <h2>Red Flag 4: Vague Scope</h2>
 <p>Phrases like "we help you every step of the way" or "full support" sound reassuring but can mean very different things. If a program cannot tell you clearly which tasks it performs and which are yours, you have no way to hold it accountable later.</p>
-<p><strong>What to do:</strong> ask for a written list of deliverables. Use our <a href="/guides/how-to-evaluate-str-accelerator-program">evaluation framework</a> to map every task to a responsible party.</p>
+<p><strong>What to do:</strong> ask for a written list of deliverables. Use the <a href="/guides/how-to-evaluate-str-accelerator-program#compare-proposals">worked proposal comparison</a> to check who reviews your property and what support the quoted fee includes.</p>
 
 <h2>Red Flag 5: No Independent Reviews</h2>
 <p>A program that only shows testimonials on its own website, with no presence on independent review platforms, gives you nothing to cross-check. Conversely, a program with a mix of reviews on independent platforms, including some critical ones, is often more trustworthy than one with only perfect ratings.</p>
