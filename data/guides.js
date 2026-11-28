@@ -74,6 +74,7 @@ export const guides = [
 <p>If you have limited time and want a hands-off investment, a coaching program may leave you with more work than you expected. If you enjoy the process and want to build skills, a done-for-you service may feel like you are paying for work you would rather do yourself.</p>
 
 <h2>Step 7: Compare Programs on the Same Scorecard</h2>
+<h3>A worked review of two accelerator proposals</h3><p>Suppose one program quotes a lower fee and offers group calls, while a second includes individual property reviews. Ask each provider to show where the written scope identifies who reviews your deal, how many reviews are included, and what happens if you walk away from the property. Record unanswered questions as pending, then compare the cost of getting the same support through each option.</p>
 <p>Finally, put each program you are considering on a single scorecard. Rate each one on scope clarity, quality of evidence, incentive transparency, contract fairness, total cost including extras, and personal fit. Weight the categories based on what matters most to you. This keeps you from being swayed by whichever sales call happened most recently.</p>
 <p>If you want a companion checklist for your calls, see our list of <a href="/guides/questions-to-ask-before-joining-str-program">questions to ask before joining an STR program</a>, and review our <a href="/guides/str-program-red-flags">STR program red flags</a> guide before you sign anything.</p>
 
