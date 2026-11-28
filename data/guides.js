@@ -319,7 +319,7 @@ export const guides = [
       "Warning signs to watch for when evaluating short-term rental coaching, accelerator, and done-for-you programs, and what to do if you spot them.",
     excerpt:
       "From pressure tactics to vague scope and unverifiable results, these are the warning signs worth pausing on before you commit to any STR program.",
-    updated: "2026-09-24",
+    updated: "2026-11-28",
     readTime: "9 min read",
     content: `
 <p>Most short-term rental programs are run by people who want their clients to succeed. Even so, the industry has enough variation in quality and transparency that it is worth knowing the warning signs. A single red flag does not necessarily mean a program is bad, but several together should make you slow down, ask more questions, or walk away. This guide lists the red flags we think matter most, why they matter, and what to do if you encounter them. We encourage you to hold BNB Accelerator to the same standard.</p>
@@ -335,6 +335,9 @@ export const guides = [
 <h2>Red Flag 3: Results Without Context</h2>
 <p>Screenshots of a single strong payout month, revenue figures without expenses, or portfolio values without debt are easy to share and hard to interpret. They are not necessarily false, but they do not tell you what a typical client experiences.</p>
 <p><strong>What to do:</strong> ask for the time period, net figures, capital deployed, and whether the example is typical. Our guide to <a href="/guides/realistic-str-investing-results">realistic STR results</a> explains how to read these claims.</p>
+
+<h3 id="verify-a-results-screenshot">Turn a payout screenshot into a review question</h3>
+<p>If a provider shows a strong month for one property, ask which month and property it represents, whether the number is gross revenue or a payout after platform deductions, and which costs were paid outside the platform. Ask which properties and months were left out. Record the answers before comparing that example with another provider’s results. Use the <a href="/guides/realistic-str-investing-results#compare-results-samples">worked results comparison</a> to see how different samples can tell different stories.</p>
 
 <h2>Red Flag 4: Vague Scope</h2>
 <p>Phrases like "we help you every step of the way" or "full support" sound reassuring but can mean very different things. If a program cannot tell you clearly which tasks it performs and which are yours, you have no way to hold it accountable later.</p>
