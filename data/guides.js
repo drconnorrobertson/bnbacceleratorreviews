@@ -7,7 +7,7 @@ export const guides = [
       "A practical framework for evaluating any short-term rental accelerator, coaching, or done-for-you program: scope, evidence, contracts, fees, and fit.",
     excerpt:
       "A step-by-step framework for judging any STR program on scope, evidence, incentives, contract terms, and personal fit before you commit money.",
-    updated: "2026-09-24",
+    updated: "2026-11-28",
     readTime: "9 min read",
     content: `
 <p>Short-term rental programs come in many shapes. Some sell recorded courses, some sell group coaching, some sell one-on-one mentorship, and some, like BNB Accelerator, operate as a done-for-you acquisition service where a team does the work on the investor's behalf. Because the labels overlap and marketing language is similar across the industry, it can be hard to compare programs fairly. This guide gives you a repeatable framework you can apply to any STR program, including ours, so you can make a decision based on evidence and fit rather than on urgency or a polished sales call.</p>
